@@ -1,0 +1,4 @@
+case,group,requirement,current_boundary_uA,next_request_uA,last_verification_ms
+ascending,first_station,steady,400,700,40
+descending,second_station,transition,400,700,60
+reentry,second_station,repeat_peak,400,700,80
