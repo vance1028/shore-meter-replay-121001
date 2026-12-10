@@ -1,0 +1,4 @@
+probe,channel,available_samples,energy_budget,may_reboot,finish_by_ms
+observe_midrange,0,1400,900,0,120
+reboot_bench,1,3600,700,1,150
+observe_tail,1,3500,800,0,145

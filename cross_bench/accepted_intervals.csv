@@ -1,0 +1,3 @@
+certificate,bench,channel,start_uamps,end_uamps,basis,end_deadline_ms,allow_narrowing
+original_a,a,0,400,920,powerup,140,1
+original_b,b,1,390,940,settled,160,0

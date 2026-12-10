@@ -1,0 +1,4 @@
+quantity,raw_min,raw_max,unit
+current,0,50000,uA
+relative_error_pct,-1,1,percent
+absolute_zero_drift,-20,20,uA
